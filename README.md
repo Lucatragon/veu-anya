@@ -41,7 +41,7 @@ Anya itself is just the audio. But, the audio *what*?
 * The audio driver itself (soon)
 * The entire system that makes sound itself possible to computers and digital machinery.
 
-I will be utilizing ALSA for the Linux version, WASAPI for the Windows version, and CoreAudio for the Macintosh version. The key is to utilize these software applications to create a Watchdog to pay attention and potentially read ``.aso`` and other file formats. Then once it's stable enough, I will make a direct relative (in intention) to Icecast, a Radio-over-the-Internet server service that lets you use your connections and your hardware to make radio stations, similar to adding a listing in a search engine. Icecast can't accept ``.aso`` and other file types; Arya Radio Network will be able to.
+I will be utilizing ALSA for the Linux version, WASAPI for the Windows version, and CoreAudio for the Macintosh version. The key is to utilize these software applications to create a Watchdog to pay attention and potentially read ``.aso`` and other file formats. Then once it's stable enough, I will make a direct relative (in intention) to Icecast, a Radio-over-the-Internet server service that lets you use your connections and your hardware to make radio stations, similar to adding a listing in a search engine. Icecast can't accept ``.aso`` and other file types; Anya Radio Network will be able to.
 
 As of right now, it will utilize compatibility with ``.wav`` files and it will also utilize Ruby as a language. The frontend will be coded in Ruby, the backend will be later coded in C. Formatting a ``.aso`` (Anya Sound Output) file will come later in this Readme.
 
