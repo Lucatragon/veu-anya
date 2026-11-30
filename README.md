@@ -12,7 +12,7 @@ However, I can't write Readme's to save my life, so XD
 
 Anywhos. 
 
-#### We're currently on version ``Alpha Mars 0.8``. Learn more about what that means [here](./UPDATEHISTORY.md)
+#### We're currently on version ``Alpha Mars 0.9``. Learn more about what that means [here](./UPDATEHISTORY.md)
 
 WHAT IS VEU ANYA?
 ----------------------------------------------------------
