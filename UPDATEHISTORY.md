@@ -9,8 +9,8 @@
 
 <ol>? Why not use actual version numbers? While it is easier to write and comprehend strings such as <strong>0.14.29</strong> or <strong>2.6.126</strong>, the versioning method used for Anya is more linear on the roadmap, and any bumps along the way cannot be mistaken for actual planned updates if logged correctly. Otherwise without proper logging, there is no way to porperly tell the difference between 0.69.420 and 0.69.421 when the roadmap was set to begin itterating say, another feature. </ol>
 
-### Current Version: ``Alpha Mars 0.8``
-#### Version Code: ``-00001 (Pre-Beta Pre-Release)`` <br><br><br>
+### Current Version: ``Alpha Mars 0.9``
+#### Version Code: ``-00000 (Beta Pre-Release Development Stage 1)`` <br><br><br>
 
 ## 🔵 Alpha (Mars)
 #### 🔵 Alpha 0 (pending update confirmation)
@@ -21,7 +21,8 @@
 * (0.2) Renamed Veu Demeteria to Veu Kiri. Closed issue [#2](https://github.com/Lucatragon/veu-anya/issues/2).
 * (0.8) Renamed Veu Kiri to Veu Anya. Closed issue [#4](https://github.com/Lucatragon/veu-anya/issues/4).
 * (0.8) Added a logo in PNG form. See [this image](/ext-source/logo.png).
-#### 🔴 Alpha 1 (Mars 1) (pending update initialization)
+* (0.9) Begun prototyping in Turbowarp
+#### 🟠 Alpha 1 (Mars 1) (Highly Unstable)
 * (1.0) Prototyping in Turbowarp
   * This involves getting the ``.aso`` and ``.asn`` files put in place for first initialization
   * Will utilize PCM WAV Audio and a MIDI-like file format system to host audio files to try to make a song
